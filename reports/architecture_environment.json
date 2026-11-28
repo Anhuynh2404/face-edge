@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-27T12:57:37.521027+00:00",
+  "version": "0.1.0-dev",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "command": [
+    "/mnt/data/face-edge/src/export/to_onnx.py",
+    "--stats-only"
+  ],
+  "stats_only": true
+}

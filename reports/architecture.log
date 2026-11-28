@@ -1,0 +1,3 @@
+{'model': 'S', 'input': 112, 'parameters': 75920, 'macs': 8949328, 'seed': 42}
+{'model': 'M', 'input': 112, 'parameters': 232568, 'macs': 23209904, 'seed': 42}
+{'model': 'L', 'input': 112, 'parameters': 610480, 'macs': 55996656, 'seed': 42}

@@ -1,0 +1,21 @@
+version: 0.1.0-dev
+seed: 42
+embedding_dim: 128
+models:
+  S:
+    input_size: 112
+    stem: 16
+    stages: [[24, 1, 2], [40, 2, 2], [64, 2, 2], [96, 1, 2]]
+  M:
+    input_size: 112
+    stem: 24
+    stages: [[32, 2, 2], [56, 2, 2], [88, 2, 3], [128, 2, 2]]
+  L:
+    input_size: 112
+    stem: 32
+    stages: [[48, 2, 2], [80, 3, 2], [128, 3, 3], [192, 2, 2]]
+benchmark:
+  warmup: 20
+  iterations: 200
+  threads: [1, 2, 4]
+  network_p95_target_ms: 500

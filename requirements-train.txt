@@ -1,0 +1,6 @@
+# Colab: use its installed PyTorch >= 2.5; capture pip freeze.
+numpy>=1.26,<2
+PyYAML==6.0.2
+pytest>=8,<9
+onnx==1.17.0
+onnxruntime==1.20.1

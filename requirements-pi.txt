@@ -1,0 +1,5 @@
+# Python 3.11 ARM64 Bookworm; system OpenCV from apt
+numpy==1.26.4
+onnxruntime==1.20.1
+tflite-runtime==2.14.0
+# ncnn installed separately; record actual version and failure if unavailable
