@@ -1,0 +1,134 @@
+[
+  {
+    "model": "S",
+    "runtime": "ort",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9999998211860657,
+    "cosine_mean": 0.9999999850988388
+  },
+  {
+    "model": "S",
+    "runtime": "ort",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9993698596954346,
+    "cosine_mean": 0.9996519923210144
+  },
+  {
+    "model": "S",
+    "runtime": "tflite",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "2.14.0",
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999850988388
+  },
+  {
+    "model": "S",
+    "runtime": "tflite",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "2.14.0",
+    "cosine_min": 0.9996951222419739,
+    "cosine_mean": 0.999796450138092
+  },
+  {
+    "model": "M",
+    "runtime": "ort",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9999998211860657,
+    "cosine_mean": 0.9999999850988388
+  },
+  {
+    "model": "M",
+    "runtime": "ort",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9995766878128052,
+    "cosine_mean": 0.9996833473443985
+  },
+  {
+    "model": "M",
+    "runtime": "tflite",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "2.14.0",
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999880790711
+  },
+  {
+    "model": "M",
+    "runtime": "tflite",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "2.14.0",
+    "cosine_min": 0.9997525811195374,
+    "cosine_mean": 0.9998350590467453
+  },
+  {
+    "model": "L",
+    "runtime": "ort",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999523162841
+  },
+  {
+    "model": "L",
+    "runtime": "ort",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9993309378623962,
+    "cosine_mean": 0.9995391726493835
+  },
+  {
+    "model": "L",
+    "runtime": "tflite",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "2.14.0",
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999701976776
+  },
+  {
+    "model": "L",
+    "runtime": "tflite",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "2.14.0",
+    "cosine_min": 0.9996511340141296,
+    "cosine_mean": 0.9997509360313416
+  }
+]

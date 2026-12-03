@@ -1,0 +1,65 @@
+[
+  {
+    "model": "S",
+    "input_shape": [
+      1,
+      112,
+      112,
+      3
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "input_scale": 0.007843137718737125,
+    "input_zero_point": -1,
+    "input_min": -0.9960784902796149,
+    "input_max": 1.003921627998352,
+    "output_shape": [
+      1,
+      128
+    ],
+    "output_scale": 3.041085676613875e-07,
+    "output_zero_point": -6,
+    "float_tensors_used_by_ops": []
+  },
+  {
+    "model": "M",
+    "input_shape": [
+      1,
+      112,
+      112,
+      3
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "input_scale": 0.007843137718737125,
+    "input_zero_point": -1,
+    "input_min": -0.9960784902796149,
+    "input_max": 1.003921627998352,
+    "output_shape": [
+      1,
+      128
+    ],
+    "output_scale": 8.00710253656689e-08,
+    "output_zero_point": 7,
+    "float_tensors_used_by_ops": []
+  },
+  {
+    "model": "L",
+    "input_shape": [
+      1,
+      112,
+      112,
+      3
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "input_scale": 0.007843137718737125,
+    "input_zero_point": -1,
+    "input_min": -0.9960784902796149,
+    "input_max": 1.003921627998352,
+    "output_shape": [
+      1,
+      128
+    ],
+    "output_scale": 4.376066797817657e-08,
+    "output_zero_point": -1,
+    "float_tensors_used_by_ops": []
+  }
+]

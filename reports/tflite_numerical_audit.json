@@ -1,0 +1,68 @@
+[
+  {
+    "model": "S",
+    "precision": "fp32",
+    "runtime_version": "2.14.0",
+    "samples": 20,
+    "seed": 47,
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999850988388,
+    "relative_l2_error_max": 2.8750551450684725e-07,
+    "status": "PASS"
+  },
+  {
+    "model": "S",
+    "precision": "int8",
+    "runtime_version": "2.14.0",
+    "samples": 20,
+    "seed": 47,
+    "cosine_min": 0.9996951222419739,
+    "cosine_mean": 0.999796450138092,
+    "relative_l2_error_max": 0.026011232286691666,
+    "status": "PASS"
+  },
+  {
+    "model": "M",
+    "precision": "fp32",
+    "runtime_version": "2.14.0",
+    "samples": 20,
+    "seed": 47,
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999880790711,
+    "relative_l2_error_max": 3.117348796877195e-07,
+    "status": "PASS"
+  },
+  {
+    "model": "M",
+    "precision": "int8",
+    "runtime_version": "2.14.0",
+    "samples": 20,
+    "seed": 47,
+    "cosine_min": 0.9997525811195374,
+    "cosine_mean": 0.9998350590467453,
+    "relative_l2_error_max": 0.022670390084385872,
+    "status": "PASS"
+  },
+  {
+    "model": "L",
+    "precision": "fp32",
+    "runtime_version": "2.14.0",
+    "samples": 20,
+    "seed": 47,
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999701976776,
+    "relative_l2_error_max": 3.8563274529224145e-07,
+    "status": "PASS"
+  },
+  {
+    "model": "L",
+    "precision": "int8",
+    "runtime_version": "2.14.0",
+    "samples": 20,
+    "seed": 47,
+    "cosine_min": 0.9996511340141296,
+    "cosine_mean": 0.9997509360313416,
+    "relative_l2_error_max": 0.03216782957315445,
+    "status": "PASS"
+  }
+]

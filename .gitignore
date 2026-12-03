@@ -1,7 +1,91 @@
+# ==========================================================
+# FaceEdge — Git Ignore Rules (Windows / Colab / Raspberry Pi)
+# ==========================================================
+
+# 1. Python bytecode, cache & test artifacts
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
 .pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 2. Virtual environments (Local, Pi & Colab uv converter)
 .venv/
+venv/
+env/
+faceedge-tflite-env/
+
+# 3. Temporary files generated on Colab
+requirements-colab.txt
+requirements-train.original.txt
+
+# 4. Datasets & Privacy (SPEC.md: không đưa dữ liệu ảnh lên Git; chỉ giữ data/splits/)
 data/*
+!data/.gitkeep
+!data/splits/
+# Chặn tuyệt đối file ảnh lọt vào kể cả trong data/splits/
+data/splits/*.jpg
+data/splits/*.jpeg
+data/splits/*.png
+data/splits/*.bmp
+data/splits/*.webp
+
+# 5. Bảo mật sinh trắc học trên Pi (khóa mã hóa & gallery người dùng đã đăng ký)
+.env
+.env.*
+*.key
+*.pem
+*.enc
+gallery/
+enrolled/
+
+# 6. Trọng số mô hình, binary xuất ra & thư mục huấn luyện
 artifacts/*
+!artifacts/.gitkeep
 checkpoints/
+runs/
+**/events.out.tfevents.*
+
+# Chặn nhầm lẫn commit file trọng số / binary lớn ở bất kỳ thư mục nào
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.onnx.data
+*.tflite
+*.param
+*.bin
+*.table
+*.npy
+*.npz
+*.h5
+*.pb
+
+# 7. File nén đóng gói chuyển giao (Colab <-> Laptop <-> Pi)
 *.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# 8. Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~

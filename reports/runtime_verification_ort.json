@@ -1,0 +1,68 @@
+[
+  {
+    "model": "S",
+    "runtime": "ort",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9999998211860657,
+    "cosine_mean": 0.9999999850988388
+  },
+  {
+    "model": "S",
+    "runtime": "ort",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9993698596954346,
+    "cosine_mean": 0.9996519923210144
+  },
+  {
+    "model": "M",
+    "runtime": "ort",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9999998211860657,
+    "cosine_mean": 0.9999999850988388
+  },
+  {
+    "model": "M",
+    "runtime": "ort",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9995766878128052,
+    "cosine_mean": 0.9996833473443985
+  },
+  {
+    "model": "L",
+    "runtime": "ort",
+    "precision": "fp32",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9999998807907104,
+    "cosine_mean": 0.9999999523162841
+  },
+  {
+    "model": "L",
+    "runtime": "ort",
+    "precision": "int8",
+    "samples": 20,
+    "seed": 47,
+    "status": "OK",
+    "runtime_version": "1.20.1",
+    "cosine_min": 0.9993309378623962,
+    "cosine_mean": 0.9995391726493835
+  }
+]

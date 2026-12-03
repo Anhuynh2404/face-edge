@@ -1,0 +1,55 @@
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Expected bias 'onnx::Conv_187' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_196' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_205' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_208' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_211' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_214' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_220' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_223' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_226' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_229' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_232' to be an initializer
+WARNING:root:Please consider pre-processing before quantization. See https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Expected bias 'onnx::Conv_243' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_252' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_255' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_258' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_261' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_270' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_273' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_279' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_288' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_291' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_297' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_300' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_306' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_309' to be an initializer
+WARNING:root:Please consider pre-processing before quantization. See https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Expected bias 'onnx::Conv_299' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_308' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_311' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_314' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_317' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_326' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_329' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_332' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_335' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_338' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_344' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_347' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_353' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_356' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_359' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_362' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_365' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_371' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_377' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_380' to be an initializer
+WARNING:root:Expected bias 'onnx::Conv_383' to be an initializer
+WARNING:root:Please consider pre-processing before quantization. See https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+S {'calibration': 'synthetic_uniform_not_face_data', 'samples': 64, 'seed': 44, 'format': 'QDQ S8S8 per-channel', 'bytes': 141757, 'sha256': 'cb0127a69dc78cdd196272f1e142776402c62e520bd2eb3b1500faf31da1c083', 'synthetic_cosine_mean': 0.9984828740358352, 'synthetic_cosine_min': 0.9978211522102356, 'onnxruntime': '1.20.1'}
+M {'calibration': 'synthetic_uniform_not_face_data', 'samples': 64, 'seed': 44, 'format': 'QDQ S8S8 per-channel', 'bytes': 332194, 'sha256': 'f721643c145a0072842238660393e21e2a8f70bd55353bcd3902b868432bdb32', 'synthetic_cosine_mean': 0.9988563895225525, 'synthetic_cosine_min': 0.998293936252594, 'onnxruntime': '1.20.1'}
+L {'calibration': 'synthetic_uniform_not_face_data', 'samples': 64, 'seed': 44, 'format': 'QDQ S8S8 per-channel', 'bytes': 738760, 'sha256': '198ce94791baed83b10e9343a3526a0044c5c26947ab4b5934b97b9650f2cd79', 'synthetic_cosine_mean': 0.9978882014751435, 'synthetic_cosine_min': 0.9968949556350708, 'onnxruntime': '1.20.1'}

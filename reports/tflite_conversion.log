@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/face-edge/src/export/convert_tflite.py", line 31, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/content/face-edge/src/export/convert_tflite.py", line 16, in main
+    r=subprocess.run(cmd,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT); (d/'tflite_conversion.log').write_text(repr(cmd)+'\n'+r.stdout); print(r.stdout); r.check_returncode()
+                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['/content/faceedge-tflite-env/bin/onnx2tf', '-i', '/content/face-edge/artifacts/S/fp32.onnx', '-o', '/tmp/tmpjiryfpur/converted', '-oiqt', '-qt', 'per-channel', '-cind', 'rgb', '/tmp/tmpjiryfpur/calib.npy', '[[[[0,0,0]]]]', '[[[[1,1,1]]]]', '-iqd', 'int8', '-oqd', 'int8']' returned non-zero exit status 1.
+
+[07mModel optimizing started[0m ============================================================
+Traceback (most recent call last):
+  File "/content/faceedge-tflite-env/lib/python3.12/site-packages/onnx2tf/onnx2tf.py", line 2157, in convert
+    result = subprocess.check_output(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/root/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'onnxsim'
+
+[33mWARNING:[0m Failed to optimize the onnx file.
+
+[07mAutomatic generation of each OP name started[0m ========================================
+[32mAutomatic generation of each OP name complete![0m
+
+[07mModel loaded[0m ========================================================================
+
+[07mModel conversion started[0m ============================================================
+[32mINFO:[0m [32minput_op_name[0m: rgb [32mshape[0m: [1, 3, 112, 112] [32mdtype[0m: float32
+Traceback (most recent call last):
+  File "/content/faceedge-tflite-env/bin/onnx2tf", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/content/faceedge-tflite-env/lib/python3.12/site-packages/onnx2tf/onnx2tf.py", line 5961, in main
+    model = convert(
+            ^^^^^^^^
+  File "/content/faceedge-tflite-env/lib/python3.12/site-packages/onnx2tf/onnx2tf.py", line 3119, in convert
+    test_data: np.ndarray = download_test_image_data()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/faceedge-tflite-env/lib/python3.12/site-packages/onnx2tf/utils/common_functions.py", line 4973, in download_test_image_data
+    test_image_data: np.ndarray = np.load(f)
+                                  ^^^^^^^^^^
+  File "/content/faceedge-tflite-env/lib/python3.12/site-packages/numpy/lib/npyio.py", line 462, in load
+    raise ValueError("Cannot load file containing pickled data "
+ValueError: Cannot load file containing pickled data when allow_pickle=False
+
